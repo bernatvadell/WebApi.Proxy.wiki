@@ -95,18 +95,3 @@ public interface IGeocode
     ...
 }
 ```
-
-#### Add my custom DelegatingHandler
-In the WebApiConfiguration you can set the customs DelegatingHandlers
-Example:
-
-``` 
-var generator = new Proxy.ProxyGenerator<IGoogleMapAPI>(new Proxy.WebApiConfiguration
-{
-    BaseAddress = "http://maps.googleapis.com/maps/api/",
-    DelegatingHandlers = new System.Net.Http.DelegatingHandler[]
-    {
-        new MyCustomDelegating()
-    }
-});
-```
